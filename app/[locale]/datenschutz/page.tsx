@@ -1,6 +1,6 @@
 // app/[locale]/datenschutz/page.tsx
 // Drop this file into your Next.js App Router project at that path.
-// Address: 20355 Hamburg · chosenfewrecords@hotmail.de
+// Address: 20355 Hamburg · maurice@nagacodex.cloud
 // This policy covers: contact/demo form, YouTube nocookie embeds, no analytics.
 // If you later add analytics (Plausible, GA, etc.), update Section 5.
 
@@ -16,14 +16,14 @@ export default function DatenschutzPage() {
     <main className="min-h-screen bg-[#090909] text-[#F0EDE6] pt-24 pb-24 px-6 md:px-14 lg:px-24">
       <div className="max-w-2xl mx-auto">
 
-        <p className="font-mono text-[10px] tracking-[0.28em] uppercase text-[#FF6A00] mb-6">
+        <p className="font-mono text-[13px] text-[#FF6A00] mb-6">
           Rechtliches
         </p>
 
         <h1 className="font-display text-4xl md:text-5xl uppercase tracking-tight mb-4">
           Datenschutzerklärung
         </h1>
-        <p className="font-mono text-[10px] tracking-[0.14em] text-[#666] mb-12">
+        <p className="font-mono text-[13px] text-[#666] mb-12">
           Stand: August 2026
         </p>
 
@@ -38,8 +38,8 @@ export default function DatenschutzPage() {
             20355 Hamburg<br />
             Deutschland<br />
             E-Mail:{' '}
-            <a href="mailto:chosenfewrecords@hotmail.de" className="text-[#FF6A00] hover:underline">
-              chosenfewrecords@hotmail.de
+            <a href="mailto:maurice@nagacodex.cloud" className="text-[#FF6A00] hover:underline">
+              maurice@nagacodex.cloud
             </a>
           </p>
         </Section>
@@ -193,7 +193,7 @@ export default function DatenschutzPage() {
             ].map(({ right, basis }) => (
               <li key={right} className="before:content-['—'] before:text-[#FF6A00] before:mr-2">
                 {right}{' '}
-                <span className="font-mono text-[9px] tracking-[0.1em] text-[#C8A84B]">
+                <span className="font-mono text-xs text-[#C8A84B]">
                   ({basis})
                 </span>
               </li>
@@ -201,8 +201,8 @@ export default function DatenschutzPage() {
           </ul>
           <p className="mt-4">
             Zur Geltendmachung Ihrer Rechte wenden Sie sich bitte per E-Mail an:{' '}
-            <a href="mailto:chosenfewrecords@hotmail.de" className="text-[#FF6A00] hover:underline">
-              chosenfewrecords@hotmail.de
+            <a href="mailto:maurice@nagacodex.cloud" className="text-[#FF6A00] hover:underline">
+              maurice@nagacodex.cloud
             </a>
           </p>
           <p className="mt-3">
@@ -232,7 +232,7 @@ export default function DatenschutzPage() {
         </Section>
 
         <div className="border-t border-white/8 pt-8">
-          <a href="/impressum" className="font-mono text-[10px] tracking-[0.18em] uppercase text-[#FF6A00] hover:underline">
+          <a href="/impressum" className="font-mono text-[13px] text-[#FF6A00] hover:underline">
             → Impressum
           </a>
         </div>
@@ -254,7 +254,7 @@ function Section({
 }) {
   return (
     <section className="mb-10 border-t border-white/8 pt-8">
-      <h2 className="font-mono text-[10px] tracking-[0.22em] uppercase text-[#C8A84B] mb-1">
+      <h2 className="font-mono text-[13px] text-[#C8A84B] mb-1">
         {number}.
       </h2>
       <h3 className="font-display text-lg uppercase tracking-tight text-[#F0EDE6] mb-4">

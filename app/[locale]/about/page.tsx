@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import { getLocale, getTranslations, setRequestLocale } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
+import Image from "next/image";
 import { SectionLabel } from "@/components/ui/SectionLabel";
 import { InstagramEmbed } from "@/components/ui/InstagramEmbed";
-import { Stamp } from "@/components/ui/Stamp";
 import { ABOUT } from "@/lib/content";
 import { pickLocaleText } from "@/lib/locale";
 
@@ -55,241 +55,101 @@ export default async function AboutPage({
   };
 
   return (
-    <section className="relative overflow-hidden bg-background px-5 pb-20 pt-28 md:px-10">
+    <div className="pt-16">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }}
       />
-      <div
-        className="pointer-events-none absolute inset-0 bg-cover bg-center opacity-[0.08] saturate-50"
-        style={{ backgroundImage: "url(/shortlord-photo.jpg)" }}
-      />
-      <div className="relative z-10 mx-auto max-w-6xl">
+
+      <section className="px-5 pb-20 pt-20 md:px-10 md:pt-28">
         <SectionLabel>{t("label")}</SectionLabel>
-        <h1 className="mb-6 max-w-[12ch] font-display text-[clamp(40px,8vw,80px)] font-black uppercase leading-[0.92] tracking-tight text-white">
-          {t("headline1")}
+        <h1 className="font-display text-[13vw] uppercase leading-[0.86] tracking-[-0.025em] text-cream [font-stretch:75%] md:text-[8.5vw]">
+          {t("headline1")} {t("headline2")}
           <br />
-          {t("headline2")}
-          <br />
-          <em className="not-italic text-accent">{t("headline3")}</em>
-          <br />
-          {t("headline4")}
+          {t("headline3")} {t("headline4")}
         </h1>
+        <div className="mt-12 grid gap-10 border-t border-cream/10 pt-10 md:grid-cols-2 md:gap-16">
+          <p className="max-w-[32ch] text-2xl leading-snug text-cream md:text-3xl">{t("answer")}</p>
+          <p className="max-w-[60ch] leading-relaxed text-cream/70">{body}</p>
+        </div>
+      </section>
 
-        <p className="mb-10 max-w-[60ch] border-l-[3px] border-accent bg-[rgba(255,106,0,0.06)] px-5 py-4 text-[16px] font-medium leading-relaxed text-cream/90">
-          {t("answer")}
-        </p>
+      <div className="relative aspect-[4/3] w-full md:aspect-[21/9]">
+        <Image src="/shortlord-photo.jpg" alt="Shortlord" fill sizes="100vw" className="object-cover object-[center_30%]" />
+      </div>
 
-        <div className="grid gap-10 md:grid-cols-2 md:gap-12">
-          <div className="min-w-0">
-            <p className="max-w-[52ch] text-[15px] leading-relaxed text-cream/70">
-              {body}
-            </p>
-
-            <div className="mt-8 space-y-4">
-              {ABOUT.accolades.slice(0, 2).map((a) => (
-                <div
-                  key={a.label}
-                  className={`border-l-[3px] p-5 ${
-                    a.tone === "accent"
-                      ? "border-accent bg-[rgba(255,106,0,0.06)]"
-                      : "border-gold bg-[rgba(200,168,75,0.06)]"
-                  }`}
-                >
-                  <div
-                    className={`mb-2 font-mono text-[8px] uppercase tracking-[0.2em] ${
-                      a.tone === "accent" ? "text-accent" : "text-gold"
-                    }`}
-                  >
-                    {a.label}
-                  </div>
-                  <p className="text-[13px] leading-relaxed text-cream/80">
-                    {a.body}
-                    {"href" in a && a.href && a.href !== BUNDESLIGA_IG ? (
-                      <>
-                        {" "}
-                        <a
-                          href={a.href}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="text-accent hover:underline"
-                        >
-                          → {a.linkLabel}
-                        </a>
-                      </>
-                    ) : null}
-                  </p>
-                </div>
-              ))}
+      <section className="px-5 py-20 md:px-10 md:py-28">
+        <dl className="grid grid-cols-2 gap-x-6 gap-y-10 md:grid-cols-4">
+          {ABOUT.stats.map((s) => (
+            <div key={s.label} className="flex flex-col-reverse justify-end">
+              <dt className="mt-2 text-sm text-muted">{s.label}</dt>
+              <dd className="font-display text-5xl text-cream md:text-6xl">{s.num}</dd>
             </div>
-          </div>
-
-          <div className="min-w-0 space-y-4">
-            <div className="grid grid-cols-2 gap-px bg-white/[0.06]">
-              {ABOUT.stats.map((s) => (
-                <div key={s.label} className="bg-surface2 p-6">
-                  <div className="font-display text-4xl font-black text-accent">
-                    {s.num}
-                  </div>
-                  <div className="mt-1 font-mono text-[8px] uppercase tracking-[0.18em] text-muted">
-                    {s.label}
-                  </div>
-                </div>
-              ))}
+          ))}
+        </dl>
+        <div className="mt-16 border-b border-cream/10">
+          {ABOUT.accolades.map((a) => (
+            <div key={a.label} className="grid gap-3 border-t border-cream/10 py-7 md:grid-cols-[18rem_1fr] md:gap-10">
+              <h2 className="text-lg font-semibold text-cream">{a.label}</h2>
+              <p className="max-w-[65ch] leading-relaxed text-muted">
+                {a.body}
+                {"href" in a && a.href ? (
+                  <>
+                    {" "}
+                    <a href={a.href} target="_blank" rel="noopener noreferrer" className="text-cream underline decoration-cream/40 underline-offset-4 hover:decoration-accent">
+                      {a.linkLabel}
+                    </a>
+                  </>
+                ) : null}
+              </p>
             </div>
+          ))}
+        </div>
+      </section>
 
-            {ABOUT.accolades.slice(2).map((a) => (
-              <div
-                key={a.label}
-                className={`border-l-[3px] p-5 ${
-                  a.tone === "accent"
-                    ? "border-accent bg-[rgba(255,106,0,0.06)]"
-                    : "border-gold bg-[rgba(200,168,75,0.06)]"
-                }`}
-              >
-                <div
-                  className={`mb-2 font-mono text-[8px] uppercase tracking-[0.2em] ${
-                    a.tone === "accent" ? "text-accent" : "text-gold"
-                  }`}
-                >
-                  {a.label}
-                </div>
-                <p className="text-[13px] leading-relaxed text-cream/80">
-                  {a.body}
-                  {"href" in a && a.href ? (
-                    <>
-                      {" "}
-                      <a
-                        href={a.href}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="text-accent hover:underline"
-                      >
-                        → {a.linkLabel}
-                      </a>
-                    </>
-                  ) : null}
-                </p>
-              </div>
+      <section className="grid gap-12 bg-surface px-5 py-20 md:px-10 md:py-28 lg:grid-cols-[1fr_minmax(280px,420px)] lg:items-center">
+        <div>
+          <p className="text-sm font-semibold text-muted">Official DFL, @bundesliga, 2022</p>
+          <h2 className="mt-3 font-display text-4xl uppercase leading-[0.9] text-cream md:text-7xl">
+            You Are The
+            <br />
+            Bundesliga
+          </h2>
+          <p className="mt-6 max-w-[48ch] leading-relaxed text-cream/75">
+            Shortlord on the verified Bundesliga Instagram — 6,500+ likes, 180M+
+            fans in reach. From Hamburg underground to the league&apos;s official
+            feed.
+          </p>
+          <a href={BUNDESLIGA_IG} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center justify-center rounded-full bg-cream px-7 text-sm font-semibold text-background transition-transform active:scale-[0.98] mt-8">
+            Watch on Instagram
+          </a>
+        </div>
+        <InstagramEmbed permalink={BUNDESLIGA_IG} caption="Bundesliga Instagram — Shortlord campaign clip" />
+      </section>
+
+      <section className="px-5 py-20 md:px-10 md:py-28">
+        <div className="grid gap-10 md:grid-cols-[18rem_1fr]">
+          <h2 id="faq-heading" className="font-display text-3xl uppercase text-cream">
+            {t("faqTitle")}
+          </h2>
+          <div aria-labelledby="faq-heading">
+            {faqs.map((f) => (
+              <details key={f.q} className="group border-t border-cream/10 py-5">
+                <summary className="flex cursor-pointer list-none items-center justify-between gap-4 text-lg font-semibold text-cream [&::-webkit-details-marker]:hidden">
+                  {f.q}
+                  <span aria-hidden className="text-muted transition-transform group-open:rotate-45">+</span>
+                </summary>
+                <p className="mt-3 max-w-[65ch] leading-relaxed text-muted">{f.a}</p>
+              </details>
             ))}
           </div>
         </div>
-      </div>
-
-      {/* Bundesliga campaign — full-width feature */}
-      <div className="relative z-10 mx-auto mt-16 max-w-6xl overflow-hidden border border-cream/15">
-        <div className="roots-stripe h-1.5 w-full" />
-        <div className="grid lg:grid-cols-[1fr_minmax(280px,420px)]">
-          <div className="kraft-panel relative flex flex-col justify-between p-7 md:p-10">
-            <div>
-              <Stamp tone="accent">Campaign · 2022</Stamp>
-              <p className="mt-5 font-mono text-[10px] font-bold uppercase tracking-[0.28em] text-black/50">
-                Official DFL · @bundesliga
-              </p>
-              <h2 className="mt-3 max-w-[14ch] font-display text-[clamp(36px,5vw,56px)] font-black uppercase leading-[0.9] tracking-tight text-black">
-                You Are The
-                <br />
-                <span className="text-[color:var(--accent)]">Bundesliga</span>
-              </h2>
-              <p className="mt-5 max-w-[42ch] text-[15px] font-medium leading-relaxed text-black/70">
-                Shortlord on the verified Bundesliga Instagram — 6,500+ likes,
-                180M+ fans in reach. From Hamburg underground to the league&apos;s
-                official feed.
-              </p>
-            </div>
-
-            <div className="mt-8 flex flex-wrap items-end gap-6 border-t border-black/10 pt-6">
-              <div>
-                <p className="font-display text-3xl font-black text-black">6.5K+</p>
-                <p className="mt-0.5 font-mono text-[8px] uppercase tracking-[0.16em] text-black/45">
-                  Likes
-                </p>
-              </div>
-              <div>
-                <p className="font-display text-3xl font-black text-black">180M+</p>
-                <p className="mt-0.5 font-mono text-[8px] uppercase tracking-[0.16em] text-black/45">
-                  Fans reached
-                </p>
-              </div>
-              <a
-                href={BUNDESLIGA_IG}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="stamp-btn ml-auto inline-flex min-h-11 items-center justify-center bg-black px-6 py-3 font-display text-sm font-black uppercase tracking-[0.08em] text-cream transition-colors duration-fast hover:bg-accent hover:text-black"
-              >
-                Watch on IG →
-              </a>
-            </div>
-          </div>
-
-          <div className="relative border-t border-cream/15 bg-background p-4 md:p-5 lg:border-l lg:border-t-0">
-            <div
-              aria-hidden
-              className="pointer-events-none absolute inset-0 opacity-[0.12]"
-              style={{
-                backgroundImage:
-                  "radial-gradient(ellipse at 70% 20%, rgba(255,106,0,0.45), transparent 55%)",
-              }}
-            />
-            <div className="relative">
-              <InstagramEmbed
-                permalink={BUNDESLIGA_IG}
-                caption="Bundesliga Instagram — Shortlord campaign clip"
-              />
-            </div>
-          </div>
+        <div className="mt-16 flex flex-wrap gap-8 border-t border-cream/10 pt-8 text-lg font-semibold">
+          <Link href="/roots" className="text-cream underline decoration-cream/40 underline-offset-4 hover:decoration-accent">Roots</Link>
+          <Link href="/features" className="text-cream underline decoration-cream/40 underline-offset-4 hover:decoration-accent">Features</Link>
+          <Link href="/demo" className="text-cream underline decoration-cream/40 underline-offset-4 hover:decoration-accent">Demo</Link>
         </div>
-      </div>
-
-      <div className="relative z-10 mx-auto mt-14 max-w-6xl border border-cream/15 bg-surface px-5 py-8 md:px-8">
-        <h2
-          id="faq-heading"
-          className="font-display text-2xl font-black uppercase tracking-tight text-cream md:text-3xl"
-        >
-          {t("faqTitle")}
-        </h2>
-        <div className="mt-5 space-y-0" aria-labelledby="faq-heading">
-          {faqs.map((f) => (
-            <details
-              key={f.q}
-              className="group border-t border-cream/10 py-4 open:bg-cream/[0.02]"
-            >
-              <summary className="cursor-pointer list-none font-display text-base font-bold uppercase tracking-wide text-cream marker:content-none [&::-webkit-details-marker]:hidden">
-                <span className="flex items-center justify-between gap-4">
-                  {f.q}
-                  <span className="font-mono text-accent transition-transform group-open:rotate-45">
-                    +
-                  </span>
-                </span>
-              </summary>
-              <p className="mt-3 max-w-[60ch] text-[14px] leading-relaxed text-cream/70">
-                {f.a}
-              </p>
-            </details>
-          ))}
-        </div>
-      </div>
-
-      <div className="relative z-10 mx-auto mt-10 flex max-w-6xl flex-col gap-3 border-t border-cream/15 pt-8 sm:flex-row sm:flex-wrap">
-        <Link
-          href="/roots"
-          className="inline-flex min-h-11 items-center justify-center border-2 border-caribbean/70 bg-caribbean/15 px-6 py-3 font-display text-sm font-bold uppercase tracking-[0.08em] text-cream transition-colors duration-fast hover:border-gold hover:text-gold"
-        >
-          Roots →
-        </Link>
-        <Link
-          href="/features"
-          className="inline-flex min-h-11 items-center justify-center border-2 border-cream/30 px-6 py-3 font-display text-sm font-bold uppercase tracking-[0.08em] text-cream transition-colors duration-fast hover:border-accent hover:text-accent"
-        >
-          Features →
-        </Link>
-        <Link
-          href="/demo"
-          className="stamp-btn inline-flex min-h-11 items-center justify-center bg-accent px-6 py-3 font-display text-sm font-black uppercase tracking-[0.08em] text-black transition-colors duration-fast hover:bg-accent-hover"
-        >
-          Demo →
-        </Link>
-      </div>
-    </section>
+      </section>
+    </div>
   );
 }

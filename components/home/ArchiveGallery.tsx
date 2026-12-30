@@ -7,7 +7,6 @@ import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { ARCHIVE_SHOTS, type ArchiveShot } from "@/lib/archive";
-import { Stamp } from "@/components/ui/Stamp";
 
 gsap.registerPlugin(useGSAP, ScrollTrigger);
 
@@ -43,21 +42,21 @@ function Frame({
       />
       <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/80 via-black/10 to-transparent" />
       <div className="pointer-events-none absolute inset-0 flex items-center justify-center opacity-0 transition-opacity duration-fast group-hover:opacity-100">
-        <span className="border border-cream/40 bg-black/55 px-3 py-2 font-mono text-[9px] uppercase tracking-[0.2em] text-cream backdrop-blur-sm">
+        <span className="border border-cream/40 bg-black/55 px-3 py-2 font-mono text-xs text-cream backdrop-blur-sm">
           View full
         </span>
       </div>
       <div className="absolute inset-x-0 bottom-0 p-3 md:p-4">
-        <span className="block font-mono text-[9px] uppercase tracking-[0.16em] text-cream">
+        <span className="block font-mono text-xs text-cream">
           {shot.caption}
         </span>
         {shot.story ? (
-          <span className="mt-1 block max-w-[42ch] font-mono text-[7px] uppercase leading-relaxed tracking-[0.1em] text-cream/55">
+          <span className="mt-1 block max-w-[42ch] font-mono text-[7px] leading-relaxed text-cream/55">
             {shot.story}
           </span>
         ) : null}
         {badge ? (
-          <span className="mt-2 inline-block font-mono text-[8px] uppercase tracking-[0.18em] text-accent">
+          <span className="mt-2 inline-block font-mono text-xs text-accent">
             {badge}
           </span>
         ) : null}
@@ -114,7 +113,7 @@ function Lightbox({
       >
         <div className="mb-3 flex items-start justify-between gap-4">
           <div className="min-w-0">
-            <p className="font-mono text-[10px] uppercase tracking-[0.22em] text-accent">
+            <p className="font-mono text-[13px] text-accent">
               Full frame
             </p>
             <p className="mt-1 font-display text-lg font-black uppercase leading-tight text-cream md:text-xl">
@@ -124,7 +123,7 @@ function Lightbox({
           <button
             type="button"
             onClick={onClose}
-            className="shrink-0 border border-cream/25 px-3 py-2 font-mono text-[10px] uppercase tracking-[0.18em] text-cream transition-colors hover:border-accent hover:text-accent"
+            className="shrink-0 border border-cream/25 px-3 py-2 font-mono text-[13px] text-cream transition-colors hover:border-accent hover:text-accent"
           >
             Close ✕
           </button>
@@ -142,7 +141,7 @@ function Lightbox({
         </div>
 
         {shot.story ? (
-          <p className="mt-3 max-w-[70ch] font-mono text-[10px] uppercase leading-relaxed tracking-[0.12em] text-cream/60">
+          <p className="mt-3 max-w-[70ch] font-mono text-[13px] leading-relaxed text-cream/60">
             {shot.story}
           </p>
         ) : null}
@@ -171,11 +170,11 @@ function Chapter({
   return (
     <div className="archive-chapter relative">
       <div className="mb-4 flex items-end gap-3 border-b border-cream/10 pb-3">
-        <span className={`font-mono text-[11px] font-bold tracking-[0.28em] ${toneClass}`}>
+        <span className={`font-mono text-sm font-bold ${toneClass}`}>
           {num}
         </span>
         <div className="min-w-0 flex-1">
-          <p className="font-mono text-[9px] uppercase tracking-[0.22em] text-muted">
+          <p className="font-mono text-xs text-muted">
             {kicker}
           </p>
           <h3 className="mt-1 font-display text-[clamp(22px,3vw,32px)] font-black uppercase leading-none tracking-tight text-cream">
@@ -274,11 +273,10 @@ export function ArchiveGallery() {
       ref={rootRef}
       className="relative scroll-mt-20 border-t border-cream/10 bg-background px-5 py-[var(--section-y)] md:px-10 md:py-[var(--section-y-lg)]"
     >
-      <div className="roots-stripe absolute inset-x-0 top-0 h-1" />
 
       <div className="archive-intro mb-10 flex flex-wrap items-end justify-between gap-4">
         <div>
-          <p className="font-mono text-[10px] uppercase tracking-[0.28em] text-accent">
+          <p className="font-mono text-[13px] text-accent">
             Film reel · Story
           </p>
           <h2 className="mt-2 max-w-[14ch] font-display text-[clamp(32px,5vw,52px)] font-black uppercase leading-[0.9] tracking-tight text-cream">
@@ -289,7 +287,6 @@ export function ArchiveGallery() {
             Tap any frame for full size.
           </p>
         </div>
-        <Stamp tone="cream">Chosenfewrecords · Film</Stamp>
       </div>
 
       <div className="space-y-10 md:space-y-12">
@@ -305,7 +302,7 @@ export function ArchiveGallery() {
                 sizes="(max-width:768px) 100vw, 40vw"
               />
               <div className="archive-copy flex flex-col justify-end bg-surface2 p-6 md:p-8">
-                <p className="font-mono text-[10px] uppercase tracking-[0.22em] text-accent">
+                <p className="font-mono text-[13px] text-accent">
                   2ruff — Ya Ready?
                 </p>
                 <p className="mt-3 max-w-[40ch] font-display text-2xl font-black uppercase leading-tight text-cream md:text-3xl">
@@ -344,32 +341,31 @@ export function ArchiveGallery() {
                 className="min-h-[420px] aspect-[3/4] lg:aspect-auto"
                 sizes="(max-width:1024px) 100vw, 45vw"
               />
-              <div className="archive-copy kraft-panel flex flex-col justify-between p-7 md:p-9">
+              <div className="archive-copy bg-surface2 flex flex-col justify-between p-7 md:p-9">
                 <div>
-                  <Stamp tone="gold">Mentor · Friend</Stamp>
-                  <p className="mt-5 font-mono text-[10px] font-bold uppercase tracking-[0.28em] text-black/50">
+                  <p className="mt-5 font-mono text-[13px] font-bold text-muted">
                     Tommy · Nneka · Shortlord
                   </p>
-                  <h4 className="mt-3 max-w-[12ch] font-display text-[clamp(28px,4vw,44px)] font-black uppercase leading-[0.9] text-black">
+                  <h4 className="mt-3 max-w-[12ch] font-display text-[clamp(28px,4vw,44px)] font-black uppercase leading-[0.9] text-cream">
                     First ever
                     <br />
                     <span className="text-[color:var(--accent)]">show</span>
                   </h4>
-                  <p className="mt-4 max-w-[44ch] text-[15px] font-medium leading-relaxed text-black/70">
+                  <p className="mt-4 max-w-[44ch] text-[15px] font-medium leading-relaxed text-cream/70">
                     {nnekaFirst.story}
                   </p>
                 </div>
-                <div className="mt-8 grid gap-3 border-t border-black/10 pt-5 sm:grid-cols-3">
+                <div className="mt-8 grid gap-3 border-t border-cream/10 pt-5 sm:grid-cols-3">
                   {[
                     ["Shortlord", "Mentor · Friend"],
                     ["Tommy", "Manager then"],
                     ["Nneka", "First ever show"],
                   ].map(([a, b]) => (
                     <div key={a}>
-                      <p className="font-display text-base font-black uppercase text-black">
+                      <p className="font-display text-base font-black uppercase text-cream">
                         {a}
                       </p>
-                      <p className="mt-0.5 font-mono text-[8px] uppercase tracking-[0.14em] text-black/45">
+                      <p className="mt-0.5 font-mono text-xs text-muted">
                         {b}
                       </p>
                     </div>
@@ -397,8 +393,7 @@ export function ArchiveGallery() {
                   sizes="(max-width:1024px) 100vw, 35vw"
                 />
                 <div className="archive-copy flex flex-col justify-center bg-surface2 p-6 md:p-7">
-                  <Stamp tone="accent">Exact night</Stamp>
-                  <p className="mt-4 font-mono text-[10px] uppercase tracking-[0.22em] text-accent">
+                  <p className="mt-4 font-mono text-[13px] text-accent">
                     Big Twins · DE tour
                   </p>
                   <p className="mt-2 font-display text-xl font-black uppercase leading-tight text-cream md:text-2xl">
@@ -407,7 +402,7 @@ export function ArchiveGallery() {
                   <p className="mt-3 text-[13px] leading-relaxed text-cream/65">
                     {nagaTour.story}
                   </p>
-                  <p className="mt-5 font-mono text-[9px] uppercase tracking-[0.2em] text-gold">
+                  <p className="mt-5 font-mono text-xs text-gold">
                     ↓ Years later · Hamburg
                   </p>
                 </div>
@@ -420,20 +415,19 @@ export function ArchiveGallery() {
                   sizes="(max-width:1024px) 100vw, 30vw"
                 />
               </div>
-              <div className="archive-copy kraft-panel p-6 md:p-8 lg:col-span-2">
+              <div className="archive-copy bg-surface2 p-6 md:p-8 lg:col-span-2">
                 <div className="flex flex-wrap items-start justify-between gap-4">
                   <div>
-                    <p className="font-mono text-[10px] font-bold uppercase tracking-[0.28em] text-black/50">
+                    <p className="font-mono text-[13px] font-bold text-muted">
                       After her Hamburg show
                     </p>
-                    <h4 className="mt-2 font-display text-[clamp(26px,3.5vw,40px)] font-black uppercase leading-[0.9] text-black">
+                    <h4 className="mt-2 font-display text-[clamp(26px,3.5vw,40px)] font-black uppercase leading-[0.9] text-cream">
                       Die P ·{" "}
                       <span className="text-[color:var(--accent)]">full circle</span>
                     </h4>
                   </div>
-                  <Stamp tone="accent">Manager admitted it</Stamp>
                 </div>
-                <p className="mt-4 max-w-[62ch] text-[14px] font-medium leading-relaxed text-black/70">
+                <p className="mt-4 max-w-[62ch] text-[14px] font-medium leading-relaxed text-cream/70">
                   {nagaNow.story}
                 </p>
               </div>
@@ -453,8 +447,7 @@ export function ArchiveGallery() {
               />
               <div className="archive-copy flex flex-col justify-between bg-surface2 p-7 md:p-9">
                 <div>
-                  <Stamp tone="gold">For Shortlord&apos;s hustle</Stamp>
-                  <p className="mt-5 font-mono text-[10px] uppercase tracking-[0.28em] text-gold">
+                  <p className="mt-5 font-mono text-[13px] text-gold">
                     Where it all started
                   </p>
                   <h4 className="mt-2 font-display text-[clamp(28px,4vw,40px)] font-black uppercase leading-[0.9] text-cream">
@@ -466,7 +459,7 @@ export function ArchiveGallery() {
                     {studio.story}
                   </p>
                 </div>
-                <p className="mt-8 font-mono text-[9px] uppercase tracking-[0.18em] text-muted">
+                <p className="mt-8 font-mono text-xs text-muted">
                   End of reel · Still building
                 </p>
               </div>

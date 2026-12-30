@@ -43,10 +43,10 @@ export async function ArtistSpread() {
           <br />
           <span className="text-accent">lord</span>
         </h2>
-        <p className="mt-4 font-mono text-[10px] uppercase tracking-[0.25em] text-accent">
+        <p className="mt-4 font-mono text-[13px] text-accent">
           {ARTIST.role}
         </p>
-        <p className="mt-2 font-mono text-[9px] uppercase tracking-[0.2em] text-cream/45">
+        <p className="mt-2 font-mono text-xs text-cream/45">
           Guyane · Chicago · Hamburg
         </p>
         <p className="mt-8 max-w-[60ch] text-base leading-relaxed text-cream/75">
@@ -62,7 +62,7 @@ export async function ArtistSpread() {
               <div className="font-display text-[22px] font-black leading-none text-accent">
                 {b.num}
               </div>
-              <div className="mt-0.5 font-mono text-[8px] uppercase tracking-[0.14em] text-muted">
+              <div className="mt-0.5 font-mono text-xs text-muted">
                 {b.txt}
               </div>
             </div>
@@ -75,13 +75,13 @@ export async function ArtistSpread() {
               key={`${row.year}-${row.text.slice(0, 24)}`}
               className="flex gap-4 border-b border-white/[0.06] py-3"
             >
-              <span className="min-w-[56px] font-mono text-[10px] font-bold tabular-nums text-gold">
+              <span className="min-w-[56px] font-mono text-[13px] font-bold tabular-nums text-gold">
                 {row.year}
               </span>
               <span className="text-sm leading-snug text-cream/70">
                 {row.text}
                 {"badge" in row && row.badge ? (
-                  <span className="ml-1.5 inline-block bg-accent px-1.5 py-0.5 align-middle font-mono text-[7px] font-bold uppercase tracking-[0.1em] text-black">
+                  <span className="ml-1.5 inline-block bg-accent px-1.5 py-0.5 align-middle font-mono text-[7px] font-bold text-black">
                     {row.badge}
                   </span>
                 ) : null}
@@ -101,7 +101,7 @@ export async function ArtistSpread() {
             href={DISCOGS_ARTIST_URL}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex min-h-11 w-full items-center justify-center border-2 border-white/15 px-6 py-3.5 font-mono text-[10px] uppercase tracking-[0.18em] text-muted transition-colors duration-fast hover:border-accent hover:text-accent sm:w-auto"
+            className="inline-flex min-h-11 w-full items-center justify-center border-2 border-white/15 px-6 py-3.5 font-mono text-[13px] text-muted transition-colors duration-fast hover:border-accent hover:text-accent sm:w-auto"
           >
             Discogs →
           </a>

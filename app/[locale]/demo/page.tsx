@@ -20,7 +20,7 @@ export default async function DemoPage({
 
         <form
           className="flex flex-col gap-2.5"
-          action="mailto:chosenfewrecords@hotmail.de"
+          action="mailto:maurice@nagacodex.cloud"
           method="POST"
           encType="text/plain"
         >

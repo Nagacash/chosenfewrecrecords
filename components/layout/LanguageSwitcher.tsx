@@ -12,7 +12,7 @@ export function LanguageSwitcher() {
   const router = useRouter();
 
   return (
-    <div className="flex items-center gap-2 font-mono text-[9px] uppercase tracking-[0.18em]">
+    <div className="flex items-center gap-2 font-mono text-xs ">
       {LOCALES.map((code) => (
         <button
           key={code}

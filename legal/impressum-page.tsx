@@ -1,6 +1,6 @@
 // app/[locale]/impressum/page.tsx
 // Drop this file into your Next.js App Router project at that path.
-// Address: 20355 Hamburg · chosenfewrecords@hotmail.de
+// Address: 20355 Hamburg · maurice@nagacodex.cloud
 
 import type { Metadata } from 'next'
 
@@ -42,7 +42,7 @@ export default function ImpressumPage() {
             Kontakt
           </h2>
           <p className="text-sm leading-relaxed opacity-80">
-            E-Mail: <a href="mailto:chosenfewrecords@hotmail.de" className="text-[#FF6A00] hover:underline">chosenfewrecords@hotmail.de</a>
+            E-Mail: <a href="mailto:maurice@nagacodex.cloud" className="text-[#FF6A00] hover:underline">maurice@nagacodex.cloud</a>
           </p>
           {/* Telefon nur angeben, wenn öffentlich zugänglich */}
           {/* <p className="text-sm leading-relaxed opacity-80 mt-1">Telefon: [TELEFON]</p> */}

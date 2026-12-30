@@ -25,7 +25,7 @@ export async function DemoTeaser() {
 
           <form
             className="flex flex-col gap-3"
-            action="mailto:chosenfewrecords@hotmail.de"
+            action="mailto:maurice@nagacodex.cloud"
             method="POST"
             encType="text/plain"
           >
@@ -49,7 +49,7 @@ export async function DemoTeaser() {
 
         <div className="kraft-panel hidden flex-col justify-between p-8 md:flex">
           <div>
-            <p className="font-mono text-[9px] font-bold uppercase tracking-[0.2em] text-black/50">
+            <p className="font-mono text-xs font-bold text-black/50">
               What we want
             </p>
             <ul className="mt-4 space-y-3 font-display text-lg font-black uppercase leading-snug text-black">

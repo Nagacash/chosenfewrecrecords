@@ -14,7 +14,7 @@ export function Stamp({
 
   return (
     <span
-      className={`inline-flex rotate-[-2deg] items-center border-2 px-2.5 py-1 font-mono text-[9px] font-bold uppercase tracking-[0.22em] ${tones[tone]}`}
+      className={`inline-flex rotate-[-2deg] items-center border-2 px-2.5 py-1 font-mono text-xs font-bold ${tones[tone]}`}
     >
       {children}
     </span>

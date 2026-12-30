@@ -62,7 +62,7 @@ export function VideosBrowser({
     >
       <div className="flex flex-wrap items-end justify-between gap-3">
         <div>
-          <p className="font-mono text-[10px] uppercase tracking-[0.28em] text-accent">
+          <p className="font-mono text-[13px] text-accent">
             {label} ·{" "}
             <a
               href={YOUTUBE_CHANNEL}
@@ -77,7 +77,7 @@ export function VideosBrowser({
             Archive
           </h2>
         </div>
-        <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-muted">
+        <p className="font-mono text-[13px] text-muted">
           {strip.length} clips
         </p>
       </div>
@@ -85,7 +85,7 @@ export function VideosBrowser({
       <div className="mt-6 grid gap-5 lg:grid-cols-[1.35fr_0.9fr] lg:gap-8">
         {/* Mobile: strip first */}
         <div className="order-1 min-w-0 lg:order-2">
-          <p className="mb-3 font-mono text-[9px] uppercase tracking-[0.2em] text-gold">
+          <p className="mb-3 font-mono text-xs text-gold">
             Pick a clip
           </p>
           <div className="flex snap-x snap-mandatory gap-2 overflow-x-auto pb-1 hide-scrollbar lg:grid lg:grid-cols-2 lg:gap-2 lg:overflow-visible">
@@ -113,7 +113,7 @@ export function VideosBrowser({
                       className="object-cover brightness-[0.7]"
                     />
                     <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-background to-transparent p-2.5 pt-8">
-                      <p className="line-clamp-2 font-mono text-[9px] uppercase tracking-[0.08em] text-cream">
+                      <p className="line-clamp-2 font-mono text-xs text-cream">
                         {video.title}
                       </p>
                     </div>
@@ -160,7 +160,7 @@ export function VideosBrowser({
               )}
             </div>
             <div className="kraft-panel p-4 sm:p-5">
-              <p className="font-mono text-[9px] font-bold uppercase tracking-[0.18em] text-black/50">
+              <p className="font-mono text-xs font-bold text-black/50">
                 Now playing
               </p>
               <p className="mt-2 font-display text-lg font-black uppercase leading-tight text-black sm:text-xl">

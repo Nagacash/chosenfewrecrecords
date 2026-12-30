@@ -5,6 +5,7 @@ import { VaultStrip } from "@/components/home/VaultStrip";
 import { NewTracks } from "@/components/home/NewTracks";
 import { HomeNext } from "@/components/home/HomeNext";
 import { Marquee } from "@/components/ui/Marquee";
+import { SleeveWall } from "@/components/home/SleeveWall";
 import { getFeaturedRelease } from "@/lib/toolost";
 
 export default async function HomePage({
@@ -22,6 +23,7 @@ export default async function HomePage({
       <Marquee />
       <NewTracks />
       <FeaturedRelease release={featured} />
+      <SleeveWall />
       <VaultStrip />
       <HomeNext />
     </>

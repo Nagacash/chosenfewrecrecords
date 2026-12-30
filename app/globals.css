@@ -88,6 +88,13 @@ p {
   text-wrap: pretty;
 }
 
+@layer components {
+  .font-display {
+    font-weight: 800;
+    font-stretch: 100%;
+  }
+}
+
 @layer utilities {
   .hide-scrollbar {
     -ms-overflow-style: none;
@@ -106,14 +113,7 @@ p {
   }
 
   .stamp-btn {
-    clip-path: polygon(
-      0 0,
-      calc(100% - 10px) 0,
-      100% 10px,
-      100% 100%,
-      10px 100%,
-      0 calc(100% - 10px)
-    );
+    border-radius: 999px;
   }
 
   .ink-outline {

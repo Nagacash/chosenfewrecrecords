@@ -6,7 +6,6 @@ import { SOCIAL } from "@/lib/social";
 import { getSpotifyForRelease } from "@/lib/spotify";
 import { SectionLabel } from "@/components/ui/SectionLabel";
 import { SpotifyEmbed } from "@/components/ui/SpotifyEmbed";
-import { Stamp } from "@/components/ui/Stamp";
 
 export async function FeaturedRelease({ release }: { release: Release }) {
   const t = await getTranslations("Featured");
@@ -55,15 +54,14 @@ export async function FeaturedRelease({ release }: { release: Release }) {
         </div>
 
         <div className="flex flex-col justify-between border-t border-cream/15 md:border-l md:border-t-0">
-          <div className="kraft-panel p-8 md:p-10">
-            <Stamp tone="accent">New Drop</Stamp>
-            <p className="mt-4 font-mono text-[10px] font-bold uppercase tracking-[0.2em] text-black/55">
+          <div className="bg-surface p-8 md:p-10">
+            <p className="mt-4 font-mono text-[13px] font-bold text-muted">
               {t("tag")}
             </p>
-            <h2 className="mt-2 font-display text-[clamp(40px,5.5vw,72px)] uppercase leading-[0.88] tracking-tight text-black">
+            <h2 className="mt-2 font-display text-[clamp(40px,5.5vw,72px)] uppercase leading-[0.88] tracking-tight text-cream">
               {release.title || t("title")}
             </h2>
-            <p className="mt-2 font-display text-lg font-bold uppercase text-black/60">
+            <p className="mt-2 font-display text-lg font-bold uppercase text-muted">
               {release.id === "top-floor"
                 ? t("artist")
                 : release.artist || t("artist")}
@@ -87,7 +85,7 @@ export async function FeaturedRelease({ release }: { release: Release }) {
                     href={s.href}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="font-mono text-[11px] uppercase tracking-[0.16em] text-cream/60 underline decoration-cream/20 underline-offset-4 transition-colors duration-fast hover:text-accent hover:decoration-accent"
+                    className="font-mono text-sm text-cream/60 underline decoration-cream/20 underline-offset-4 transition-colors duration-fast hover:text-accent hover:decoration-accent"
                   >
                     {s.label}
                   </a>

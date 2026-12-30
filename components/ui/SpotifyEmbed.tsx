@@ -52,7 +52,7 @@ export function SpotifyEmbed({
           className="absolute inset-0 z-10 flex items-center justify-center bg-background/55 px-3 backdrop-blur-[1px] transition-opacity duration-fast hover:bg-background/40"
           aria-label="Play on Spotify — pauses site beat"
         >
-          <span className="border border-accent bg-background/90 px-3 py-2 font-mono text-[9px] font-bold uppercase tracking-[0.16em] text-accent">
+          <span className="border border-accent bg-background/90 px-3 py-2 font-mono text-xs font-bold text-accent">
             Play on Spotify
           </span>
         </button>

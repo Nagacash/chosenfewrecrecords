@@ -22,21 +22,12 @@ export function BrandMark({
     <span
       className={`logo-mark group relative inline-flex items-center justify-center ${size === "nav" ? "px-1" : "px-2"}`}
     >
-      {/* Orange heat ring */}
-      <span
-        aria-hidden
-        className="logo-pulse pointer-events-none absolute -inset-2 rounded-sm border border-accent/40 md:-inset-3"
-      />
-      <span
-        aria-hidden
-        className="pointer-events-none absolute -inset-1 bg-accent/10 opacity-0 blur-xl transition-opacity duration-fast group-hover:opacity-100"
-      />
       <Image
         src="/chosenfew_logo_white.png"
         alt="Chosenfewrecords"
         width={dims.w}
         height={dims.h}
-        className={`${dims.className} relative z-10 mix-blend-screen drop-shadow-[0_0_24px_rgba(255,106,0,0.35)] transition-transform duration-fast group-hover:scale-[1.04]`}
+        className={`${dims.className} relative z-10 mix-blend-screen transition-transform duration-fast group-hover:scale-[1.04]`}
         priority={size === "nav" || size === "hero"}
         unoptimized
       />

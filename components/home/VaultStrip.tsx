@@ -1,65 +1,37 @@
 import Image from "next/image";
-import { Stamp } from "@/components/ui/Stamp";
-import { FlagBarrage } from "@/components/ui/Flags";
-import { AmbientVideo } from "@/components/ui/AmbientVideo";
+import { FlagGuyane } from "@/components/ui/Flags";
 
-/** From-the-vault object strip — real sleeve + vinyl motif */
+/** From the vault: the 1995 sleeve with its record pulled halfway out */
 export function VaultStrip() {
   return (
-    <section className="border-y border-cream/10 bg-surface">
-      <div className="grid md:grid-cols-[1.1fr_1fr_1fr]">
-        <div className="relative min-h-[220px] overflow-hidden md:min-h-[280px]">
+    <section className="border-t border-cream/10 bg-surface px-5 py-20 md:px-10 md:py-32">
+      <div className="mx-auto grid max-w-6xl items-center gap-14 md:grid-cols-2 md:gap-20">
+        <div className="group relative aspect-square w-[78%]">
+          <div
+            aria-hidden
+            className="absolute inset-[3%] translate-x-[30%] rounded-full shadow-[0_30px_60px_rgba(8,6,4,0.55)] transition-transform duration-700 ease-out [background:radial-gradient(circle,#141210_0_1.5%,#FF6A00_1.8%_17%,transparent_17.5%),repeating-radial-gradient(circle,#0c0a09_0_2px,#1f1b17_3px_4px)] group-hover:translate-x-[38%] motion-reduce:transition-none"
+          />
           <Image
             src="/2ruff.jpg"
-            alt="2ruff Wicked Witch vinyl sleeve — 1995"
+            alt="2ruff, Ya Ready? vinyl sleeve, 1995"
             fill
-            className="object-cover"
-            sizes="(max-width:768px) 100vw, 40vw"
+            sizes="(max-width:768px) 78vw, 34vw"
+            className="object-cover shadow-[0_30px_60px_rgba(8,6,4,0.55)]"
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-background/90 to-transparent" />
-          <div className="absolute bottom-4 left-4 right-4">
-            <Stamp>From the vault · 1995</Stamp>
-            <p className="mt-2 font-display text-xl font-black uppercase text-cream">
-              2ruff — Ya Ready?
-            </p>
-            <p className="font-mono text-[9px] uppercase tracking-[0.16em] text-muted">
-              B-side · Metronome / Polydor
-            </p>
-          </div>
         </div>
 
-        <div className="relative min-h-[180px] overflow-hidden border-t border-cream/10 md:border-l md:border-t-0 md:min-h-full">
-          <AmbientVideo
-            src="/videos/vinyl-spin.mp4"
-            poster="/textures/vinyl.png"
-            className="absolute inset-0 h-full w-full object-cover"
-          />
-          <div className="absolute inset-0 bg-background/35" />
-          <div className="absolute bottom-4 left-4">
-            <p className="font-mono text-[9px] uppercase tracking-[0.2em] text-accent">
-              Object
-            </p>
-            <p className="mt-1 font-display text-lg font-black uppercase text-cream">
-              Vinyl grooves
-            </p>
-          </div>
-        </div>
-
-        <div className="kraft-panel relative flex min-h-[180px] flex-col justify-end border-t border-black/10 p-6 md:border-l md:border-t-0 md:min-h-full">
-          <p className="font-mono text-[9px] font-bold uppercase tracking-[0.2em] text-black/50">
-            Chosenfewrecords
-          </p>
-          <p className="mt-2 font-display text-2xl font-black uppercase leading-none text-black">
-            Always
+        <div>
+          <p className="text-sm font-semibold text-muted">From the vault, 1995</p>
+          <h2 className="mt-3 font-display text-5xl uppercase leading-[0.9] text-cream md:text-7xl">
+            2ruff
             <br />
-            Independent
-          </p>
-          <p className="mt-3 max-w-[28ch] text-sm font-medium leading-snug text-black/70">
+            Ya Ready?
+          </h2>
+          <p className="mt-5 text-muted">B-side on Metronome / Polydor</p>
+          <p className="mt-10 max-w-[34ch] border-t border-cream/15 pt-6 text-xl leading-relaxed text-cream">
             Guyanese roots. American blood. German home. Black independent forever.
           </p>
-          <div className="mt-5">
-            <FlagBarrage size="sm" />
-          </div>
+          <FlagGuyane className="mt-6 block h-10 w-[60px]" title="Guyane" />
         </div>
       </div>
     </section>

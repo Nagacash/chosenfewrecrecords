@@ -207,7 +207,7 @@ export function CatalogueBrowser({
         id="releases-grid"
         className="scroll-mt-20 bg-background px-5 py-[var(--section-y)] md:px-10"
       >
-        <p className="font-mono text-sm uppercase tracking-wider text-muted">
+        <p className="font-mono text-sm text-muted">
           {labels.empty}
         </p>
       </section>
@@ -237,14 +237,14 @@ export function CatalogueBrowser({
       <div className="relative z-10">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div>
-            <p className="font-mono text-[10px] uppercase tracking-[0.28em] text-accent">
+            <p className="font-mono text-[13px] text-accent">
               {labels.label}
             </p>
             <h2 className="mt-2 font-display text-[clamp(36px,5vw,64px)] font-black uppercase leading-[0.9] tracking-tight text-cream">
               {labels.headline}
             </h2>
           </div>
-          <p className="font-mono text-[10px] uppercase tracking-[0.18em] text-muted">
+          <p className="font-mono text-[13px] text-muted">
             {countLabel}
           </p>
         </div>
@@ -262,7 +262,7 @@ export function CatalogueBrowser({
                 type="button"
                 role="tab"
                 aria-selected={on}
-                className={`cat-chip inline-flex min-h-11 shrink-0 items-center border px-3.5 py-2.5 font-mono text-[10px] uppercase tracking-[0.16em] transition-colors duration-fast ${
+                className={`cat-chip inline-flex min-h-11 shrink-0 items-center border px-3.5 py-2.5 font-mono text-[13px] transition-colors duration-fast ${
                   on
                     ? "border-accent bg-accent text-black"
                     : "border-cream/20 bg-black/30 text-cream/70 hover:border-cream/45 hover:text-cream"
@@ -301,14 +301,14 @@ export function CatalogueBrowser({
                 />
                 <div className="pointer-events-none absolute inset-0 ink-outline" />
                 <div className="absolute left-3 top-3">
-                  <span className="inline-block rotate-[-3deg] border-2 border-accent bg-background/85 px-2 py-1 font-mono text-[8px] font-bold uppercase tracking-[0.16em] text-accent backdrop-blur-sm">
+                  <span className="inline-block rotate-[-3deg] border-2 border-accent bg-background/85 px-2 py-1 font-mono text-xs font-bold text-accent backdrop-blur-sm">
                     {year || "—"}
                   </span>
                 </div>
               </div>
 
               <div className="kraft-panel p-4 sm:p-5 md:p-6">
-                <p className="font-mono text-[9px] font-bold uppercase tracking-[0.2em] text-black/50">
+                <p className="font-mono text-xs font-bold text-black/50">
                   {labels.pick}
                 </p>
                 <h3 className="mt-2 font-display text-[clamp(26px,7vw,44px)] font-black uppercase leading-[0.9] tracking-tight text-black">
@@ -317,7 +317,7 @@ export function CatalogueBrowser({
                 <p className="mt-2 font-display text-base font-bold uppercase text-black/60">
                   {active.artist}
                 </p>
-                <p className="mt-2 font-mono text-[10px] uppercase tracking-[0.14em] text-black/45">
+                <p className="mt-2 font-mono text-[13px] text-black/45">
                   {meta}
                 </p>
               </div>
@@ -334,7 +334,7 @@ export function CatalogueBrowser({
                       href={spotifyOpenUrl(spotify)}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex min-h-11 items-center font-mono text-[10px] uppercase tracking-[0.16em] text-accent hover:underline"
+                      className="inline-flex min-h-11 items-center font-mono text-[13px] text-accent hover:underline"
                     >
                       {labels.onSpotify} →
                     </a>
@@ -345,7 +345,7 @@ export function CatalogueBrowser({
                     title={`${active.title} — YouTube`}
                   />
                 ) : (
-                  <p className="font-mono text-[10px] uppercase tracking-[0.14em] text-muted">
+                  <p className="font-mono text-[13px] text-muted">
                     {labels.archive}
                   </p>
                 )}
@@ -365,10 +365,10 @@ export function CatalogueBrowser({
             {shelves.map((shelf) => (
               <div key={shelf.key}>
                 <div className="mb-3 flex items-baseline justify-between gap-3">
-                  <h3 className="font-mono text-[10px] uppercase tracking-[0.22em] text-gold">
+                  <h3 className="font-mono text-[13px] text-gold">
                     {shelf.title}
                   </h3>
-                  <span className="font-mono text-[9px] uppercase tracking-[0.14em] text-muted">
+                  <span className="font-mono text-xs text-muted">
                     {shelf.items.length}
                   </span>
                 </div>
@@ -424,7 +424,7 @@ export function CatalogueBrowser({
                             <p className="line-clamp-2 font-display text-[13px] font-black uppercase leading-tight text-cream">
                               {release.title}
                             </p>
-                            <p className="mt-0.5 truncate font-mono text-[8px] uppercase tracking-[0.12em] text-muted">
+                            <p className="mt-0.5 truncate font-mono text-xs text-muted">
                               {y || "—"} · {release.artist}
                             </p>
                           </div>
@@ -437,7 +437,7 @@ export function CatalogueBrowser({
             ))}
 
             {filtered.length === 0 ? (
-              <p className="font-mono text-xs uppercase tracking-wider text-muted">
+              <p className="font-mono text-xs text-muted">
                 {labels.empty}
               </p>
             ) : null}

@@ -29,7 +29,7 @@
     "badge": "GY · CHI · HH"
   },
   "Hero": {
-    "eyebrow": "01 — Chosenfewrecords · Hamburg · Est. 2006",
+    "eyebrow": "Chosenfewrecords · Hamburg · Est. 2006",
     "line1": "Chosen",
     "line2": "Few",
     "line3": "Records",
@@ -38,14 +38,14 @@
     "ctaVideos": "Videos ansehen"
   },
   "Featured": {
-    "label": "02 — Neuester Release",
+    "label": "Neuester Release",
     "tag": "Neu — Chosenfewrecords · 2026",
     "title": "Top Floor",
     "artist": "Shortlord — Lo-fi House",
     "catalogue": "Vollständiger Katalog"
   },
   "Catalogue": {
-    "label": "03 — Katalog",
+    "label": "Katalog",
     "headline": "The Crate",
     "empty": "Nichts in diesem Regal…",
     "all": "Alle",
@@ -61,17 +61,17 @@
     "shelf1990s": "90er · Origins"
   },
   "Artist": {
-    "label": "04 — Der Artist",
+    "label": "Der Artist",
     "role": "Artist · Producer · Owner & CEO · Chosenfewrecords",
     "bio": "Shortlord ist der Owner von Chosenfewrecords. Wurzeln in Französisch-Guayana (Guyane), mit karibischer Linie auch nach Martinique und St. Lucia. US-Amerikaner väterlicherseits — Chicago. Aufgewachsen neben der Army Base in Hessen. Die Idee zu Black Angel Records kam von ihm — gegründet von Eric I.Q. Gray. „The Fight“ zuerst auf Black Angel, dann BMG-Pickup und massive MTV-Rotation in Deutschland 1998/1999. Chosenfewrecords seit 2006 — unabhängig, Hamburg, für immer.",
     "cta": "Artist-Seite"
   },
   "Videos": {
-    "label": "06 — Video-Archiv",
+    "label": "Video-Archiv",
     "all": "Alle Videos → @chosenfewrecords"
   },
   "About": {
-    "label": "07 — Das Label",
+    "label": "Das Label",
     "headline1": "Zwanzig",
     "headline2": "Jahre.",
     "headline3": "Hamburg.",
@@ -87,7 +87,7 @@
     "faq3a": "Hamburg, Deutschland (20355). Offizieller Partner: NAGA Club."
   },
   "Demo": {
-    "label": "08 — Einreichen",
+    "label": "Einreichen",
     "headline": "Schick deine Demo.",
     "sub": "Nur Links. Keine Anhänge. Wir hören alles. Antwort innerhalb von 4 Wochen.",
     "name": "Dein Name",

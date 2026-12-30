@@ -30,13 +30,13 @@ export default async function PostPage({ params: { locale, slug } }: Props) {
 
   return (
     <article className="mx-auto max-w-3xl px-5 pb-20 pt-28 md:px-10">
-      <Link href="/blog" className="font-mono text-[10px] uppercase tracking-[0.2em] text-muted hover:text-accent">
+      <Link href="/blog" className="font-mono text-[13px] text-muted hover:text-accent">
         ← {t("title")}
       </Link>
       <h1 className="mt-6 font-display text-4xl font-bold uppercase text-cream">
         {pickLocaleText(post.title, locale)}
       </h1>
-      <time dateTime={post.date} className="mt-3 block font-mono text-[10px] tracking-[0.2em] text-muted">
+      <time dateTime={post.date} className="mt-3 block font-mono text-[13px] text-muted">
         {new Date(post.date).toLocaleDateString(locale)}
       </time>
       {post.body[isAppLocale(locale) ? locale : "en"].map((paragraph) => (

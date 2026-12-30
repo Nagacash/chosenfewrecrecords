@@ -1,6 +1,6 @@
 // app/[locale]/datenschutz/page.tsx
 // Drop this file into your Next.js App Router project at that path.
-// Address: 20355 Hamburg · chosenfewrecords@hotmail.de
+// Address: 20355 Hamburg · maurice@nagacodex.cloud
 // This policy covers: contact/demo form, YouTube nocookie embeds, no analytics.
 // If you later add analytics (Plausible, GA, etc.), update Section 5.
 
@@ -38,8 +38,8 @@ export default function DatenschutzPage() {
             20355 Hamburg<br />
             Deutschland<br />
             E-Mail:{' '}
-            <a href="mailto:chosenfewrecords@hotmail.de" className="text-[#FF6A00] hover:underline">
-              chosenfewrecords@hotmail.de
+            <a href="mailto:maurice@nagacodex.cloud" className="text-[#FF6A00] hover:underline">
+              maurice@nagacodex.cloud
             </a>
           </p>
         </Section>
@@ -201,8 +201,8 @@ export default function DatenschutzPage() {
           </ul>
           <p className="mt-4">
             Zur Geltendmachung Ihrer Rechte wenden Sie sich bitte per E-Mail an:{' '}
-            <a href="mailto:chosenfewrecords@hotmail.de" className="text-[#FF6A00] hover:underline">
-              chosenfewrecords@hotmail.de
+            <a href="mailto:maurice@nagacodex.cloud" className="text-[#FF6A00] hover:underline">
+              maurice@nagacodex.cloud
             </a>
           </p>
           <p className="mt-3">

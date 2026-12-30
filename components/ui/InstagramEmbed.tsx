@@ -113,14 +113,14 @@ export function InstagramEmbed({ permalink, caption }: Props) {
           allowFullScreen
         />
         <div className="flex items-center justify-between gap-4 border-t border-cream/10 px-4 py-3.5">
-          <p className="font-mono text-[9px] uppercase tracking-[0.18em] text-muted">
+          <p className="font-mono text-xs text-muted">
             Official @bundesliga post
           </p>
           <a
             href={href}
             target="_blank"
             rel="noopener noreferrer"
-            className="font-mono text-[10px] uppercase tracking-[0.18em] text-accent transition-colors hover:text-accent-hover"
+            className="font-mono text-[13px] text-accent transition-colors hover:text-accent-hover"
           >
             Open →
           </a>
@@ -138,7 +138,7 @@ export function InstagramEmbed({ permalink, caption }: Props) {
           className="absolute inset-x-0 top-1 z-[1] flex h-[420px] flex-col items-center justify-center gap-3 bg-[#0c0b0a] md:h-[520px]"
         >
           <div className="h-10 w-10 animate-pulse border-2 border-accent/50" />
-          <p className="font-mono text-[9px] uppercase tracking-[0.22em] text-cream/40">
+          <p className="font-mono text-xs text-cream/40">
             Loading Instagram…
           </p>
         </div>
@@ -167,7 +167,7 @@ export function InstagramEmbed({ permalink, caption }: Props) {
             href={href}
             target="_blank"
             rel="noopener noreferrer"
-            className="font-mono text-[11px] uppercase tracking-[0.16em] text-accent"
+            className="font-mono text-sm text-accent"
           >
             {caption || "View on Instagram"}
           </a>

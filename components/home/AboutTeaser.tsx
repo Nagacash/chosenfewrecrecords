@@ -43,7 +43,7 @@ export async function AboutTeaser() {
                 }`}
               >
                 <div
-                  className={`mb-2 font-mono text-[9px] font-bold uppercase tracking-[0.2em] ${
+                  className={`mb-2 font-mono text-xs font-bold ${
                     a.tone === "accent" ? "text-accent" : "text-gold"
                   }`}
                 >
@@ -72,7 +72,7 @@ export async function AboutTeaser() {
 
         <div className="space-y-6 md:pt-8">
           <div className="kraft-panel p-6 md:p-8">
-            <p className="font-mono text-[9px] font-bold uppercase tracking-[0.2em] text-black/50">
+            <p className="font-mono text-xs font-bold text-black/50">
               Press clip
             </p>
             <p className="mt-2 font-display text-2xl font-black uppercase leading-tight text-black">
@@ -89,7 +89,7 @@ export async function AboutTeaser() {
                 <div className="font-display text-4xl font-black tabular-nums text-accent">
                   {s.num}
                 </div>
-                <div className="mt-1 font-mono text-[8px] uppercase tracking-[0.18em] text-muted">
+                <div className="mt-1 font-mono text-xs text-muted">
                   {s.label}
                 </div>
               </div>
@@ -105,7 +105,7 @@ export async function AboutTeaser() {
                 }`}
               >
                 <div
-                  className={`mb-2 font-mono text-[9px] font-bold uppercase tracking-[0.2em] ${
+                  className={`mb-2 font-mono text-xs font-bold ${
                     a.tone === "accent" ? "text-accent" : "text-gold"
                   }`}
                 >

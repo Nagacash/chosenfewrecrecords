@@ -45,7 +45,7 @@ export function ReleaseCard({
 
           {spotify ? (
             <div className="absolute right-3 top-3 translate-y-1 opacity-0 transition-all duration-fast group-hover:translate-y-0 group-hover:opacity-100">
-              <span className="inline-block rotate-[-4deg] border-2 border-accent bg-background/80 px-2 py-1 font-mono text-[8px] font-bold uppercase tracking-[0.18em] text-accent backdrop-blur-sm">
+              <span className="inline-block rotate-[-4deg] border-2 border-accent bg-background/80 px-2 py-1 font-mono text-xs font-bold text-accent backdrop-blur-sm">
                 On Spotify
               </span>
             </div>
@@ -57,12 +57,12 @@ export function ReleaseCard({
             >
               {release.title}
             </div>
-            <div className="mt-1 font-mono text-[9px] uppercase tracking-[0.12em] text-gold">
+            <div className="mt-1 font-mono text-xs text-gold">
               {release.artist}
             </div>
-            <div className="mt-0.5 font-mono text-[9px] text-muted">{yearLine}</div>
+            <div className="mt-0.5 font-mono text-xs text-muted">{yearLine}</div>
             {release.tag ? (
-              <span className="mt-2 inline-block bg-accent px-1.5 py-0.5 font-mono text-[8px] font-bold uppercase tracking-[0.1em] text-black">
+              <span className="mt-2 inline-block bg-accent px-1.5 py-0.5 font-mono text-xs font-bold text-black">
                 {release.tag}
               </span>
             ) : null}

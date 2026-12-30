@@ -1,6 +1,6 @@
 // app/[locale]/impressum/page.tsx
 // Drop this file into your Next.js App Router project at that path.
-// Address: 20355 Hamburg · chosenfewrecords@hotmail.de
+// Address: 20355 Hamburg · maurice@nagacodex.cloud
 
 import type { Metadata } from 'next'
 
@@ -15,7 +15,7 @@ export default function ImpressumPage() {
       <div className="max-w-2xl mx-auto">
 
         {/* Section label */}
-        <p className="font-mono text-[10px] tracking-[0.28em] uppercase text-[#FF6A00] mb-6">
+        <p className="font-mono text-[13px] text-[#FF6A00] mb-6">
           Rechtliches
         </p>
 
@@ -25,7 +25,7 @@ export default function ImpressumPage() {
 
         {/* ── Angaben gemäß § 5 TMG ── */}
         <section className="mb-10">
-          <h2 className="font-mono text-[10px] tracking-[0.22em] uppercase text-[#C8A84B] mb-4">
+          <h2 className="font-mono text-[13px] text-[#C8A84B] mb-4">
             Angaben gemäß § 5 TMG
           </h2>
           <p className="text-sm leading-relaxed opacity-80">
@@ -38,11 +38,11 @@ export default function ImpressumPage() {
 
         {/* ── Kontakt ── */}
         <section className="mb-10 border-t border-white/8 pt-8">
-          <h2 className="font-mono text-[10px] tracking-[0.22em] uppercase text-[#C8A84B] mb-4">
+          <h2 className="font-mono text-[13px] text-[#C8A84B] mb-4">
             Kontakt
           </h2>
           <p className="text-sm leading-relaxed opacity-80">
-            E-Mail: <a href="mailto:chosenfewrecords@hotmail.de" className="text-[#FF6A00] hover:underline">chosenfewrecords@hotmail.de</a>
+            E-Mail: <a href="mailto:maurice@nagacodex.cloud" className="text-[#FF6A00] hover:underline">maurice@nagacodex.cloud</a>
           </p>
           {/* Telefon nur angeben, wenn öffentlich zugänglich */}
           {/* <p className="text-sm leading-relaxed opacity-80 mt-1">Telefon: [TELEFON]</p> */}
@@ -50,7 +50,7 @@ export default function ImpressumPage() {
 
         {/* ── Umsatzsteuer-ID ── */}
         <section className="mb-10 border-t border-white/8 pt-8">
-          <h2 className="font-mono text-[10px] tracking-[0.22em] uppercase text-[#C8A84B] mb-4">
+          <h2 className="font-mono text-[13px] text-[#C8A84B] mb-4">
             Umsatzsteuer-Identifikationsnummer
           </h2>
           <p className="text-sm leading-relaxed opacity-80">
@@ -61,7 +61,7 @@ export default function ImpressumPage() {
 
         {/* ── Verantwortlich für den Inhalt ── */}
         <section className="mb-10 border-t border-white/8 pt-8">
-          <h2 className="font-mono text-[10px] tracking-[0.22em] uppercase text-[#C8A84B] mb-4">
+          <h2 className="font-mono text-[13px] text-[#C8A84B] mb-4">
             Verantwortlich für den Inhalt nach § 55 Abs. 2 RStV
           </h2>
           <p className="text-sm leading-relaxed opacity-80">
@@ -72,7 +72,7 @@ export default function ImpressumPage() {
 
         {/* ── Haftung für Inhalte ── */}
         <section className="mb-10 border-t border-white/8 pt-8">
-          <h2 className="font-mono text-[10px] tracking-[0.22em] uppercase text-[#C8A84B] mb-4">
+          <h2 className="font-mono text-[13px] text-[#C8A84B] mb-4">
             Haftung für Inhalte
           </h2>
           <p className="text-sm leading-relaxed opacity-80">
@@ -90,7 +90,7 @@ export default function ImpressumPage() {
 
         {/* ── Haftung für Links ── */}
         <section className="mb-10 border-t border-white/8 pt-8">
-          <h2 className="font-mono text-[10px] tracking-[0.22em] uppercase text-[#C8A84B] mb-4">
+          <h2 className="font-mono text-[13px] text-[#C8A84B] mb-4">
             Haftung für Links
           </h2>
           <p className="text-sm leading-relaxed opacity-80">
@@ -108,7 +108,7 @@ export default function ImpressumPage() {
 
         {/* ── Urheberrecht ── */}
         <section className="mb-10 border-t border-white/8 pt-8">
-          <h2 className="font-mono text-[10px] tracking-[0.22em] uppercase text-[#C8A84B] mb-4">
+          <h2 className="font-mono text-[13px] text-[#C8A84B] mb-4">
             Urheberrecht
           </h2>
           <p className="text-sm leading-relaxed opacity-80">
@@ -127,7 +127,7 @@ export default function ImpressumPage() {
         </section>
 
         <div className="border-t border-white/8 pt-8">
-          <a href="/datenschutz" className="font-mono text-[10px] tracking-[0.18em] uppercase text-[#FF6A00] hover:underline">
+          <a href="/datenschutz" className="font-mono text-[13px] text-[#FF6A00] hover:underline">
             → Datenschutzerklärung
           </a>
         </div>

@@ -29,7 +29,7 @@
     "badge": "GY · CHI · HH"
   },
   "Hero": {
-    "eyebrow": "01 — Chosenfewrecords · Hamburg · Est. 2006",
+    "eyebrow": "Chosenfewrecords · Hamburg · Est. 2006",
     "line1": "Chosen",
     "line2": "Few",
     "line3": "Records",
@@ -38,7 +38,7 @@
     "ctaVideos": "Watch Videos"
   },
   "Featured": {
-    "label": "02 — Latest Release",
+    "label": "Latest Release",
     "tag": "New Release — Chosenfewrecords · 2026",
     "title": "Top Floor",
     "artist": "Shortlord — Lo-fi House",
@@ -46,7 +46,7 @@
     "catalogue": "View Full Catalogue"
   },
   "Catalogue": {
-    "label": "03 — Catalogue",
+    "label": "Catalogue",
     "headline": "The Crate",
     "empty": "Nothing in this shelf…",
     "all": "All",
@@ -62,17 +62,17 @@
     "shelf1990s": "90s · Origins"
   },
   "Artist": {
-    "label": "04 — The Artist",
+    "label": "The Artist",
     "role": "Artist · Producer · Owner & CEO · Chosenfewrecords",
     "bio": "Shortlord is the owner of Chosenfewrecords. Roots in French Guiana (Guyane), with Caribbean lineage also traced to Martinique and St. Lucia. US-American on his father's side — Chicago. Raised beside the army base in Hessen. He sparked the idea for Black Angel Records (founded by Eric I.Q. Gray) — The Fight dropped there first, then BMG picked it up with massive MTV rotation in Germany 1998/1999. Chosenfewrecords since 2006. Gold record at 18. Now back in full effect.",
     "cta": "Full Artist Page"
   },
   "Videos": {
-    "label": "06 — Video Archive",
+    "label": "Video Archive",
     "all": "All Videos → @chosenfewrecords"
   },
   "About": {
-    "label": "07 — The Label",
+    "label": "The Label",
     "headline1": "Twenty",
     "headline2": "Years.",
     "headline3": "Hamburg.",
@@ -88,7 +88,7 @@
     "faq3a": "Hamburg, Germany (20355). Official partner: NAGA Club."
   },
   "Demo": {
-    "label": "08 — Submit",
+    "label": "Submit",
     "headline": "Send Your Demo.",
     "sub": "Links only. No attachments. We listen to everything. Response within 4 weeks.",
     "name": "Your Name",

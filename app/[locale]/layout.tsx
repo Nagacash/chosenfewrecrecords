@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { NextIntlClientProvider } from "next-intl";
 import { getMessages, getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
-import { Archivo_Black, Outfit, Space_Mono } from "next/font/google";
+import { Bricolage_Grotesque, Onest } from "next/font/google";
 import { routing } from "@/i18n/routing";
 import { isAppLocale } from "@/lib/locale";
 import { Header } from "@/components/layout/Header";
@@ -12,25 +12,16 @@ import { AmbientDock } from "@/components/audio/AmbientDock";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { SITE_URL } from "@/lib/site";
 
-const display = Archivo_Black({
-  weight: "400",
+const display = Bricolage_Grotesque({
   subsets: ["latin"],
+  axes: ["opsz", "wdth"],
   variable: "--font-display",
   display: "swap",
 });
 
-/** Fresh body — Outfit reads modern, not 2004 UI */
-const body = Outfit({
-  weight: ["400", "500", "600", "700"],
+const body = Onest({
   subsets: ["latin"],
   variable: "--font-body",
-  display: "swap",
-});
-
-const mono = Space_Mono({
-  weight: ["400", "700"],
-  subsets: ["latin"],
-  variable: "--font-mono",
   display: "swap",
 });
 
@@ -119,7 +110,7 @@ export default async function LocaleLayout({
   const messages = await getMessages();
 
   return (
-    <html lang={locale} className={`${display.variable} ${body.variable} ${mono.variable}`}>
+    <html lang={locale} className={`${display.variable} ${body.variable}`}>
       <body className="min-h-screen bg-background font-body text-base leading-relaxed text-cream antialiased">
         <JsonLd locale={locale} />
         <NextIntlClientProvider messages={messages}>

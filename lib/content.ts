@@ -154,11 +154,6 @@ export const ARTIST = {
       badge: "Vision",
     },
     {
-      year: "Now",
-      text: "Shortlord and Lyn T — 30 years later in the Boogiepark studio where it all started. For Shortlord’s hustle.",
-      badge: "Boogiepark",
-    },
-    {
       year: "2024",
       text: "Ganja — Shortlord & Warrior Rapper School.",
       badge: "Main",
@@ -169,6 +164,11 @@ export const ARTIST = {
       year: "2026",
       text: "Top Floor · Nice N Sweet · Ayree · Run Di City — active on all platforms.",
       badge: "New",
+    },
+    {
+      year: "Now",
+      text: "Shortlord and Lyn T — 30 years later in the Boogiepark studio where it all started. For Shortlord’s hustle.",
+      badge: "Boogiepark",
     },
   ],
 } as const;

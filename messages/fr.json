@@ -29,7 +29,7 @@
     "badge": "GY · CHI · HH"
   },
   "Hero": {
-    "eyebrow": "01 — Chosenfewrecords · Hamburg · Est. 2006",
+    "eyebrow": "Chosenfewrecords · Hamburg · Est. 2006",
     "line1": "Chosen",
     "line2": "Few",
     "line3": "Records",
@@ -38,7 +38,7 @@
     "ctaVideos": "Voir les vidéos"
   },
   "Featured": {
-    "label": "02 — Dernier Release",
+    "label": "Dernier Release",
     "tag": "Nouveau — Chosenfewrecords · 2026",
     "title": "Top Floor",
     "artist": "Shortlord — Lo-fi House",
@@ -46,7 +46,7 @@
     "catalogue": "Voir le catalogue"
   },
   "Catalogue": {
-    "label": "03 — Catalogue",
+    "label": "Catalogue",
     "headline": "The Crate",
     "empty": "Rien dans ce rayon…",
     "all": "Tout",
@@ -62,17 +62,17 @@
     "shelf1990s": "90s · Origins"
   },
   "Artist": {
-    "label": "04 — L'Artiste",
+    "label": "L'Artiste",
     "role": "Artiste · Producteur · Owner & CEO · Chosenfewrecords",
     "bio": "Shortlord est l'owner de Chosenfewrecords. Racines en Guyane française, lignée caribéenne aussi vers la Martinique et Sainte-Lucie. Américain du côté de son père — Chicago. Grandi à côté de la base militaire en Hesse. L'idée de Black Angel Records vient de lui — fondé par Eric I.Q. Gray. The Fight d'abord sur Black Angel, puis BMG et une rotation MTV massive en Allemagne 1998/1999. Chosenfewrecords depuis 2006 — indépendant, Hambourg, pour toujours.",
     "cta": "Page artiste"
   },
   "Videos": {
-    "label": "06 — Archives vidéo",
+    "label": "Archives vidéo",
     "all": "Toutes les vidéos → @chosenfewrecords"
   },
   "About": {
-    "label": "07 — Le Label",
+    "label": "Le Label",
     "headline1": "Vingt",
     "headline2": "Ans.",
     "headline3": "Hambourg.",
@@ -88,7 +88,7 @@
     "faq3a": "Hambourg, Allemagne (20355). Partenaire officiel : NAGA Club."
   },
   "Demo": {
-    "label": "08 — Envoyer",
+    "label": "Envoyer",
     "headline": "Envoie ta démo.",
     "sub": "Liens uniquement. Pas de pièces jointes. On écoute tout. Réponse sous 4 semaines.",
     "name": "Ton nom",

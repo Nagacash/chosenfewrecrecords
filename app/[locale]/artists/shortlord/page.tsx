@@ -39,149 +39,90 @@ export default async function ShortlordPage({
 
   return (
     <>
-      <section className="min-h-screen bg-background pt-16">
-        <div className="grid md:grid-cols-2">
-          <div className="relative min-h-[50vh] md:min-h-[calc(100vh-4rem)]">
-            <Image
-              src="/shortlord-photo.jpg"
-              alt="Shortlord"
-              fill
-              priority
-              className="object-cover object-top"
-              sizes="(max-width:768px) 100vw, 50vw"
-            />
-            <div className="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-background md:bg-gradient-to-r md:from-transparent md:via-transparent md:to-background" />
-          </div>
-
-          <div className="flex flex-col justify-center px-5 py-16 md:px-12 md:py-24">
-            <SectionLabel>{t("label")}</SectionLabel>
-            <h1 className="font-display text-[clamp(64px,8vw,120px)] font-black uppercase leading-[0.85] tracking-tight text-white">
-              Short
-              <br />
-              <span className="text-accent">lord</span>
-            </h1>
-            <p className="mt-4 font-mono text-[9px] uppercase tracking-[0.25em] text-accent">
-              {ARTIST.role}
-            </p>
-            <p className="mt-6 max-w-[52ch] border-l-[3px] border-accent pl-4 text-[15px] font-medium leading-relaxed text-cream/90">
-              Shortlord is a Hamburg hip-hop and Caribbean artist — roots in
-              French Guiana, Chicago on his father&apos;s side — and the owner of
-              Chosenfewrecords since 2006.
-            </p>
-            <p className="mt-5 max-w-[52ch] text-[15px] leading-relaxed text-cream/70">
-              {bio}
-            </p>
-            <p className="mt-4 max-w-[52ch] text-[13px] leading-relaxed text-muted">
-              {DISCOGS_PROFILE}
-            </p>
-            <div className="mt-4 flex flex-col gap-2 sm:flex-row sm:flex-wrap sm:gap-4">
-              <a
-                href={SOCIAL.instagramShortlord}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="font-mono text-[10px] uppercase tracking-[0.18em] text-accent hover:underline"
-              >
-                Instagram · @shortlord_hh →
-              </a>
-              <a
-                href={ARTIST.discogsUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="font-mono text-[10px] uppercase tracking-[0.18em] text-accent hover:underline"
-              >
-                Discogs credits →
-              </a>
-            </div>
-
-            <div className="mt-8 flex flex-wrap gap-2">
-              {ARTIST.badges.map((b) => (
-                <div
-                  key={b.txt}
-                  className="border border-white/[0.06] bg-surface2 px-3.5 py-2.5"
-                >
-                  <div className="font-display text-[22px] font-black leading-none text-accent">
-                    {b.num}
-                  </div>
-                  <div className="mt-0.5 font-mono text-[8px] uppercase tracking-[0.14em] text-muted">
-                    {b.txt}
-                  </div>
-                </div>
-              ))}
-            </div>
-
-            <div className="mt-10 space-y-0">
-              {ARTIST.timeline.map((row) => (
-                <div
-                  key={`${row.year}-${row.text.slice(0, 24)}`}
-                  className="flex gap-4 border-t border-white/[0.06] py-2.5"
-                >
-                  <span className="min-w-[52px] font-mono text-[10px] font-bold text-gold">
-                    {row.year}
-                  </span>
-                  <span className="text-[13px] leading-snug text-cream/70">
-                    {row.text}
-                    {"badge" in row && row.badge ? (
-                      <span className="ml-1.5 inline-block bg-accent px-1.5 py-0.5 align-middle font-mono text-[7px] uppercase tracking-[0.1em] text-black">
-                        {row.badge}
-                      </span>
-                    ) : null}
-                    {"href" in row && row.href ? (
-                      <>
-                        {" "}
-                        <a
-                          href={row.href}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="font-mono text-[9px] uppercase tracking-[0.1em] text-accent"
-                        >
-                          → {row.linkLabel}
-                        </a>
-                      </>
-                    ) : null}
-                  </span>
-                </div>
-              ))}
-            </div>
-          </div>
+      <section className="relative flex min-h-[88dvh] flex-col justify-end overflow-hidden">
+        <Image
+          src="/shortlord-photo.jpg"
+          alt="Shortlord"
+          fill
+          priority
+          sizes="100vw"
+          className="object-cover object-[center_20%]"
+        />
+        <div className="absolute inset-0 bg-gradient-to-t from-background via-background/30 to-transparent" />
+        <div className="relative px-5 pb-10 md:px-10">
+          <p className="text-base font-semibold text-cream">{ARTIST.role}</p>
+          <h1 className="mt-2 font-display text-[18vw] font-black uppercase leading-[0.82] tracking-[-0.03em] text-cream [font-stretch:75%]">
+            Shortlord
+          </h1>
         </div>
       </section>
 
-      <section className="border-y border-cream/10 bg-surface px-5 py-10 md:px-10 md:py-14">
-        <p className="font-mono text-[10px] uppercase tracking-[0.28em] text-accent">
-          Frames
-        </p>
-        <h2 className="mt-2 font-display text-[clamp(28px,4vw,44px)] font-black uppercase leading-none text-cream">
-          Shortlord
-        </h2>
-        <div className="mt-6 grid gap-px bg-cream/10 sm:grid-cols-3">
-          {[
-            {
-              src: "/shortlord-photo.jpg",
-              alt: "Shortlord — portrait",
-            },
-            {
-              src: "/photos/shortlord-2.jpg",
-              alt: "Shortlord — city frame",
-            },
-            {
-              src: "/photos/shortlord-3.jpg",
-              alt: "Shortlord — NAGA frame",
-            },
-          ].map((shot) => (
-            <div
-              key={shot.src}
-              className="relative aspect-[3/4] overflow-hidden bg-background sm:aspect-square"
-            >
-              <Image
-                src={shot.src}
-                alt={shot.alt}
-                fill
-                className="object-cover object-top"
-                sizes="(max-width:640px) 100vw, 33vw"
-              />
-            </div>
-          ))}
+      <section className="grid gap-16 px-5 py-20 md:grid-cols-[1.2fr_1fr] md:px-10 md:py-28">
+        <div>
+          <SectionLabel>{t("label")}</SectionLabel>
+          <p className="max-w-[30ch] text-2xl leading-snug text-cream md:text-4xl md:leading-[1.2]">
+            Shortlord is a Hamburg hip-hop and Caribbean artist — roots in
+            French Guiana, Chicago on his father&apos;s side — and the owner of
+            Chosenfewrecords since 2006.
+          </p>
+          <p className="mt-8 max-w-[60ch] leading-relaxed text-cream/75">{bio}</p>
+          <p className="mt-5 max-w-[60ch] leading-relaxed text-muted">
+            {DISCOGS_PROFILE}
+          </p>
+          <div className="mt-8 flex flex-wrap gap-6 text-sm font-semibold">
+            <a href={SOCIAL.instagramShortlord} target="_blank" rel="noopener noreferrer" className="text-cream underline decoration-cream/40 underline-offset-8 hover:decoration-accent">
+              Instagram @shortlord_hh
+            </a>
+            <a href={ARTIST.discogsUrl} target="_blank" rel="noopener noreferrer" className="text-cream underline decoration-cream/40 underline-offset-8 hover:decoration-accent">
+              Discogs credits
+            </a>
+          </div>
+
+          <dl className="mt-14 flex flex-wrap gap-x-14 gap-y-8 border-t border-cream/10 pt-8">
+            {ARTIST.badges.map((b) => (
+              <div key={b.txt} className="flex flex-col-reverse">
+                <dt className="mt-1 text-sm text-muted">{b.txt}</dt>
+                <dd className="font-display text-4xl font-black text-cream">{b.num}</dd>
+              </div>
+            ))}
+          </dl>
         </div>
+
+        <ol>
+          {ARTIST.timeline.map((row) => (
+            <li
+              key={`${row.year}-${row.text.slice(0, 24)}`}
+              className="grid grid-cols-[4.5rem_1fr] gap-4 border-t border-cream/10 py-4"
+            >
+              <span className="font-semibold tabular-nums text-cream">{row.year}</span>
+              <span className="leading-relaxed text-muted">
+                {row.text}
+                {"badge" in row && row.badge ? (
+                  <span className="ml-2 text-sm text-accent">{row.badge}</span>
+                ) : null}
+                {"href" in row && row.href ? (
+                  <>
+                    {" "}
+                    <a href={row.href} target="_blank" rel="noopener noreferrer" className="text-cream underline decoration-cream/40 underline-offset-4 hover:decoration-accent">
+                      {row.linkLabel}
+                    </a>
+                  </>
+                ) : null}
+              </span>
+            </li>
+          ))}
+        </ol>
+      </section>
+
+      <section className="grid gap-3 px-5 pb-20 md:grid-cols-[1.4fr_1fr] md:px-10">
+        {[
+          { src: "/photos/shortlord-3.jpg", alt: "Shortlord, close portrait", cls: "aspect-[4/3] md:aspect-auto md:min-h-[640px]" },
+          { src: "/photos/shortlord-2.jpg", alt: "Shortlord in the city", cls: "aspect-[3/4]" },
+        ].map((shot) => (
+          <div key={shot.src} className={`relative overflow-hidden bg-surface ${shot.cls}`}>
+            <Image src={shot.src} alt={shot.alt} fill className="object-cover object-top" sizes="(max-width:768px) 100vw, 55vw" />
+          </div>
+        ))}
       </section>
 
       <Discography />

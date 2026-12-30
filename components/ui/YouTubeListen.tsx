@@ -50,7 +50,7 @@ export function YouTubeListen({
             <span className="absolute left-1/2 top-1/2 flex h-12 w-12 -translate-x-1/2 -translate-y-1/2 items-center justify-center bg-accent stamp-btn">
               <span className="ml-0.5 border-y-[7px] border-l-[12px] border-y-transparent border-l-black" />
             </span>
-            <span className="absolute bottom-3 left-3 border border-cream/30 bg-background/80 px-2 py-1 font-mono text-[8px] uppercase tracking-[0.16em] text-cream backdrop-blur-sm">
+            <span className="absolute bottom-3 left-3 border border-cream/30 bg-background/80 px-2 py-1 font-mono text-xs text-cream backdrop-blur-sm">
               YouTube
             </span>
           </button>
@@ -60,7 +60,7 @@ export function YouTubeListen({
         href={youtubeWatchUrl(id)}
         target="_blank"
         rel="noopener noreferrer"
-        className="inline-flex min-h-11 items-center font-mono text-[10px] uppercase tracking-[0.16em] text-accent hover:underline"
+        className="inline-flex min-h-11 items-center font-mono text-[13px] text-accent hover:underline"
       >
         Open on YouTube →
       </a>

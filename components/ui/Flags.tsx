@@ -100,7 +100,7 @@ export function FlagBarrage({ size = "md" }: { size?: "sm" | "md" | "lg" }) {
             <f.Flag className={`${box} block`} />
           </div>
           {size !== "sm" ? (
-            <p className="mt-1.5 text-center font-mono text-[8px] font-bold uppercase tracking-[0.18em] text-cream/70">
+            <p className="mt-1.5 text-center font-mono text-xs font-bold text-cream/70">
               {f.label}
             </p>
           ) : null}
@@ -130,13 +130,13 @@ export function FlagBand() {
               <f.Flag className="h-16 w-24 md:h-20 md:w-[7.5rem]" />
             </div>
             <div>
-              <p className="font-mono text-[10px] font-bold uppercase tracking-[0.28em] text-accent">
+              <p className="font-mono text-[13px] font-bold text-accent">
                 {f.id === "gy" ? "01" : f.id === "us" ? "02" : "03"} — Flag
               </p>
               <p className="mt-1 font-display text-2xl font-black uppercase leading-none text-cream md:text-3xl">
                 {f.label}
               </p>
-              <p className="mt-1 font-mono text-[10px] uppercase tracking-[0.16em] text-muted">
+              <p className="mt-1 font-mono text-[13px] text-muted">
                 {f.place}
               </p>
             </div>

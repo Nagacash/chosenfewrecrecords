@@ -1,7 +1,7 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Link, usePathname } from "@/i18n/navigation";
 import { LanguageSwitcher } from "./LanguageSwitcher";
 import { BrandMark } from "@/components/ui/BrandMark";
@@ -30,8 +30,18 @@ export function Header() {
   const [open, setOpen] = useState(false);
   const [moreOpen, setMoreOpen] = useState(false);
 
+  // On the home page the hero carries the logo; show the small one once scrolled.
+  const [scrolled, setScrolled] = useState(false);
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > window.innerHeight / 3);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
+  const hideLogo = pathname === "/" && !scrolled;
+
   const linkClass = (active: boolean) =>
-    `inline-flex min-h-11 items-center px-1 font-mono text-[10px] uppercase tracking-[0.2em] transition-colors duration-fast ${
+    `inline-flex min-h-11 items-center px-1 font-mono text-[13px] transition-colors duration-fast ${
       active ? "text-accent" : "text-white/55 hover:text-accent"
     }`;
 
@@ -42,9 +52,12 @@ export function Header() {
 
   return (
     <header className="fixed inset-x-0 top-0 z-nav border-b border-cream/10 bg-background/90 backdrop-blur-md">
-      <div className="roots-stripe h-0.5 w-full" />
       <nav className="flex h-[4.25rem] items-center justify-between gap-3 px-5 md:px-10">
-        <BrandMark size="nav" href="/" />
+        <div
+          className={`transition-[opacity,visibility] duration-300 ${hideLogo ? "invisible opacity-0" : "opacity-100"}`}
+        >
+          <BrandMark size="nav" href="/" />
+        </div>
 
         <ul className="hidden items-center gap-5 lg:flex">
           {PRIMARY.map((link) => (
@@ -75,7 +88,7 @@ export function Header() {
                     <Link
                       href={link.href}
                       onClick={closeMenus}
-                      className={`block px-4 py-3 font-mono text-[10px] uppercase tracking-[0.18em] transition-colors hover:bg-surface2 hover:text-accent ${
+                      className={`block px-4 py-3 font-mono text-[13px] transition-colors hover:bg-surface2 hover:text-accent ${
                         isActive(pathname, link.href)
                           ? "text-accent"
                           : "text-white/70"
@@ -92,9 +105,6 @@ export function Header() {
 
         <div className="flex items-center gap-3 sm:gap-4">
           <LanguageSwitcher />
-          <span className="hidden bg-accent px-3 py-2 font-mono text-[8px] font-bold uppercase tracking-[0.18em] text-black sm:inline">
-            {t("badge")}
-          </span>
           <button
             type="button"
             className="flex h-11 w-11 flex-col items-center justify-center gap-1.5 lg:hidden"
@@ -122,7 +132,7 @@ export function Header() {
               <Link
                 href={link.href}
                 onClick={closeMenus}
-                className={`flex min-h-12 items-center font-mono text-[11px] uppercase tracking-[0.22em] ${
+                className={`flex min-h-12 items-center font-mono text-sm ${
                   isActive(pathname, link.href)
                     ? "text-accent"
                     : "text-white/85"

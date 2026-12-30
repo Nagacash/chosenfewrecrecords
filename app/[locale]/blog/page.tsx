@@ -33,7 +33,7 @@ export default async function BlogPage({
       <ul className="mt-10 divide-y divide-cream/10">
         {POSTS.map((post) => (
           <li key={post.slug} className="py-6">
-            <time dateTime={post.date} className="font-mono text-[10px] tracking-[0.2em] text-muted">
+            <time dateTime={post.date} className="font-mono text-[13px] text-muted">
               {new Date(post.date).toLocaleDateString(locale)}
             </time>
             <h2 className="mt-2 font-display text-2xl font-bold uppercase">

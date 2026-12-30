@@ -30,7 +30,7 @@ export default async function ArtistsPage({
           <h1 className="font-display text-4xl font-black uppercase text-white">
             Shortlord
           </h1>
-          <p className="mt-2 font-mono text-[10px] uppercase tracking-[0.2em] text-accent">
+          <p className="mt-2 font-mono text-[13px] text-accent">
             Artist · Producer · Owner &amp; CEO · Chosenfewrecords
           </p>
         </div>

@@ -35,7 +35,7 @@ export default async function ReleaseDetailPage({
           />
         </div>
         <div>
-          <p className="mb-3 font-mono text-[10px] uppercase tracking-section text-accent">
+          <p className="mb-3 font-mono text-[13px] text-accent">
             Release
           </p>
           <h1 className="mb-3 font-display text-5xl font-black uppercase leading-none text-white md:text-6xl">
@@ -44,14 +44,14 @@ export default async function ReleaseDetailPage({
           <p className="mb-6 font-display text-xl italic uppercase text-muted">
             {release.artist}
           </p>
-          <p className="mb-8 font-mono text-xs uppercase tracking-wider text-gold">
+          <p className="mb-8 font-mono text-xs text-gold">
             {release.meta ||
               [release.release_date?.slice(0, 4), release.format]
                 .filter(Boolean)
                 .join(" · ")}
           </p>
           {release.tag ? (
-            <span className="mb-8 inline-block bg-accent px-2 py-1 font-mono text-[9px] uppercase tracking-[0.12em] text-black">
+            <span className="mb-8 inline-block bg-accent px-2 py-1 font-mono text-xs text-black">
               {release.tag}
             </span>
           ) : null}
@@ -67,7 +67,7 @@ export default async function ReleaseDetailPage({
                 href={spotifyOpenUrl(spotify)}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="mt-3 inline-block font-mono text-[10px] uppercase tracking-[0.18em] text-accent hover:underline"
+                className="mt-3 inline-block font-mono text-[13px] text-accent hover:underline"
               >
                 Open in Spotify →
               </a>
@@ -80,7 +80,7 @@ export default async function ReleaseDetailPage({
               />
             </div>
           ) : (
-            <p className="mb-8 font-mono text-[10px] uppercase tracking-[0.14em] text-muted">
+            <p className="mb-8 font-mono text-[13px] text-muted">
               Not streaming yet —{" "}
               <a
                 href={SOCIAL.spotifyArtist}
@@ -95,7 +95,7 @@ export default async function ReleaseDetailPage({
 
           <Link
             href="/releases"
-            className="font-mono text-[10px] uppercase tracking-[0.18em] text-accent hover:underline"
+            className="font-mono text-[13px] text-accent hover:underline"
           >
             ← Catalogue
           </Link>
