@@ -29,7 +29,7 @@ export function VaultStrip() {
           </h2>
           <p className="mt-5 text-muted">B-side on Metronome / Polydor</p>
           <p className="mt-10 max-w-[34ch] border-t border-cream/15 pt-6 text-xl leading-relaxed text-cream">
-            Guyanese roots. American blood. German home. Black independent forever.
+            Guyane roots. American blood. German home. Black independent forever.
           </p>
           <FlagGuyane className="mt-6 block h-10 w-[60px]" title="Guyane" />
         </div>
