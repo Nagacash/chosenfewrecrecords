@@ -1,4 +1,11 @@
 {
+  "NewTracks": {
+    "title": "Neue Tracks"
+  },
+  "Blog": {
+    "title": "Blog",
+    "description": "Neuigkeiten vom Label Chosenfewrecords."
+  },
   "Meta": {
     "brand": "Chosenfewrecords",
     "title": "Chosenfewrecords — Hip-Hop & Caribbean Label Hamburg",
@@ -7,6 +14,7 @@
     "ogAlt": "Shortlord mit Nneka bei ihrem ersten Konzert — Chosenfewrecords Archiv"
   },
   "Nav": {
+    "blog": "Blog",
     "home": "Home",
     "releases": "Releases",
     "catalogue": "Katalog",

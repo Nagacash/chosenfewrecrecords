@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import { POSTS } from "@/lib/blog";
 import { routing } from "@/i18n/routing";
 import { INDEXABLE_PATHS, SITE_URL } from "@/lib/site";
 
@@ -7,7 +8,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();
 
   return routing.locales.flatMap((locale) =>
-    INDEXABLE_PATHS.map((path) => {
+    [...INDEXABLE_PATHS, ...POSTS.map((p) => `/blog/${p.slug}`)].map((path) => {
       const url = `${base}/${locale}${path}`;
       const languages = Object.fromEntries(
         routing.locales.map((l) => [l, `${base}/${l}${path}`]),

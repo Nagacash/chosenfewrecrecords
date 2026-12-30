@@ -11,6 +11,7 @@ const PRIMARY = [
   { href: "/releases", key: "releases" as const },
   { href: "/artists/shortlord", key: "artist" as const },
   { href: "/videos", key: "videos" as const },
+  { href: "/blog", key: "blog" as const },
   { href: "/roots", key: "roots" as const },
   { href: "/about", key: "label" as const },
   { href: "/demo", key: "demo" as const },

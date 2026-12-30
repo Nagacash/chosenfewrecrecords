@@ -9,6 +9,7 @@ export const INDEXABLE_PATHS = [
   "/releases",
   "/artists/shortlord",
   "/videos",
+  "/blog",
   "/about",
   "/features",
   "/roots",

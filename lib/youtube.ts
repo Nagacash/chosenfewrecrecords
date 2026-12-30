@@ -3,6 +3,23 @@ export type CuratedVideo = {
   title: string;
 };
 
+/** Newest tracks, shown first. Kept apart because the channel API misses uploads from other channels. */
+export const NEW_TRACKS: CuratedVideo[] = [
+  {
+    id: "yVzWom50nwA",
+    title: "ShortLord — Freestyle (Official Music Video)",
+  },
+  {
+    id: "e9x6RQ9EJd0",
+    title: "BigXthaPlug & GloRilla — FAF (Remix, prod. Shortlord)",
+  },
+];
+
+const withNewTracks = (videos: CuratedVideo[]) => [
+  ...NEW_TRACKS,
+  ...videos.filter((v) => !NEW_TRACKS.some((n) => n.id === v.id)),
+];
+
 export const CURATED_VIDEOS: CuratedVideo[] = [
   {
     id: "r18gyNSKxIs",
@@ -131,7 +148,7 @@ export function youtubeThumb(id: string) {
 }
 
 export async function getVideos(): Promise<CuratedVideo[]> {
-  if (!process.env.YOUTUBE_API_KEY) return CURATED_VIDEOS;
+  if (!process.env.YOUTUBE_API_KEY) return withNewTracks(CURATED_VIDEOS);
 
   try {
     const url = new URL("https://www.googleapis.com/youtube/v3/playlistItems");
@@ -141,7 +158,7 @@ export async function getVideos(): Promise<CuratedVideo[]> {
     url.searchParams.set("key", process.env.YOUTUBE_API_KEY);
 
     const res = await fetch(url.toString(), { next: { revalidate: 3600 } });
-    if (!res.ok) return CURATED_VIDEOS;
+    if (!res.ok) return withNewTracks(CURATED_VIDEOS);
 
     const json = (await res.json()) as {
       items?: Array<{
@@ -160,8 +177,8 @@ export async function getVideos(): Promise<CuratedVideo[]> {
         }))
         .filter((v) => v.id && v.title) ?? [];
 
-    return mapped.length ? mapped : CURATED_VIDEOS;
+    return withNewTracks(mapped.length ? mapped : CURATED_VIDEOS);
   } catch {
-    return CURATED_VIDEOS;
+    return withNewTracks(CURATED_VIDEOS);
   }
 }
